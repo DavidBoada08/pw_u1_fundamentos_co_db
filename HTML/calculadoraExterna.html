@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora Externa</title>
+    <script src="../JS/script.js"></script>
+  </head>
+  <body>
+    <header></header>
+    <nav></nav>
+    <section>
+      <div id="id_div"></div>
+      <label id="id_lb_1" for="id_n1">Número 1</label>
+      <input id="id_n1" type="number" />
+      <label id="id_lb_2" for="id_n2">Número 2</label>
+      <input id="id_n2" type="number" />
+      <button onclick="cambiarColor('id_lb_1', 'violet')">Cambiar 1</button>
+      <button onclick="cambiarColor('id_lb_2', 'red')">Cambiar 2</button>
+      <button onclick="agregarElemento('id_div', construirH1())">
+        Agregar HTML
+      </button>
+      <button onclick="eliminarElemento('id_lb_1')">Eliminar HTML</button>
+      <button onclick="ocultarElemento('id_lb_1')">Ocultar HTML</button>
+      <button onclick="mostrarElemento('id_lb_1')">Mostrar HTML</button>
+
+      <hr>
+
+      <button onclick="evaluarOperacion('+')">+</button>
+      <button onclick="evaluarOperacion('-')">-</button>
+      <button onclick="evaluarOperacion('*')">x</button>
+      <button onclick="evaluarOperacion('/')">/</button>
+
+      <label id="id_resultado" for=""></label>
+    </section>
+    <aside></aside>
+    <footer></footer>
+  </body>
+</html>
